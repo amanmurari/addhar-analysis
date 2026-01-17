@@ -1,7 +1,5 @@
 # Aadhaar Data Analytics and Machine Learning Report
-
 ---
-
 ## Summary
 
 This report presents a comprehensive machine learning analysis of UIDAI's Aadhaar enrolment and authentication data. Our analysis processed **4.3+ million records** across three datasets, identifying meaningful patterns, trends, and anomalies that can support informed decision-making.
@@ -22,6 +20,7 @@ This report presents a comprehensive machine learning analysis of UIDAI's Aadhaa
 
 ## Table of Contents
 
+0. [github](http://github.com/amanmurari/addhar-analysis)
 1. [Problem Statement and Approach](#1-problem-statement-and-approach)
 2. [Datasets Used](#2-datasets-used)
 3. [Methodology](#3-methodology)
