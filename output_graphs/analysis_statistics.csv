@@ -1,0 +1,23 @@
+Metric,Value
+Total Enrolment Records,"983,000"
+Total Biometric Records,"1,766,159"
+Total Demographic Records,"1,598,012"
+Unique States,49
+Unique Districts,964
+Unique Pincodes,19463
+Date Range Start,2025-03-02
+Date Range End,2025-12-31
+Total Enrolments (Sum),"5,331,661"
+Total Bio Authentications,"68,261,002"
+Total Demo Authentications,"36,597,390"
+Anomaly Days Detected,5
+Prediction Model R² Score,0.9902
+Prediction Model MAE,593.89
+Forecast Model R² Score (Leakage-Free),-2.6550
+Forecast Model MAE (Leakage-Free),"49,366.98"
+Overall Gini (State Enrolment Concentration),0.7387
+Overall HHI (State Enrolment Concentration),0.081822
+Top-1 Share (State Enrolments),0.1881
+Top-5 Share (State Enrolments),0.5283
+Top-10 Share (State Enrolments),0.7677
+Optimal Clusters,4
